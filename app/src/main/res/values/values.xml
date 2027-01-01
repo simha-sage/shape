@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Shape</string>
+    <color name="brand">#1C5F5B</color>
+    <color name="background">#0F1514</color>
+    <style name="Theme.Shape" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:windowSplashScreenBackground">@color/background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

@@ -1,0 +1,10 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+# Never commit the signing key
+keystore.properties
+*.jks
+*.keystore
+*.apk
